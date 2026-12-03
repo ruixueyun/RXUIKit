@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'RXUIKit'
-  s.version          = '4.0.0.1002'
+  s.version          = '4.0.0.1003'
   #s.version          = '3.0.0.102'
   s.summary          = 'ruixue UI framework.'
 
@@ -31,7 +31,7 @@ TODO: Add long description of the pod here.
 
   s.ios.deployment_target = '15.0'
 
-   s.source_files = '*.framework/Headers/*.{h,m,plist}'
+   s.source_files = 'RXUIKit.framework/Headers/*.{h,m,plist}'
   
    s.vendored_frameworks = '*.framework'
   
@@ -50,6 +50,5 @@ TODO: Add long description of the pod here.
   s.platform = :ios, '15.0'
   s.dependency 'RXSDK_Pure', '4.0.0.1001'
   s.dependency 'RXWXSDK', '4.0.0.1001'
-  s.dependency 'RXAuthSDK_official'
   
 end
